@@ -1,0 +1,55 @@
+{
+  "tests": [
+    {
+      "name": "Project Structure Check",
+      "setup": "",
+      "run": "python autograding_tests/check_structure.py",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 8
+    },
+    {
+      "name": "Git Commit History",
+      "setup": "",
+      "run": "python autograding_tests/check_commits.py",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 7
+    },
+    {
+      "name": "Task Class Implementation",
+      "setup": "pip install -q -r requirements.txt",
+      "run": "python autograding_tests/check_task_class.py",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Student Tests Pass",
+      "setup": "pip install -q -r requirements.txt",
+      "run": "python autograding_tests/run_tests.py",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Test Coverage (85%+)",
+      "setup": "pip install -q -r requirements.txt",
+      "run": "python autograding_tests/check_coverage.py",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 15
+    }
+  ]
+}
+

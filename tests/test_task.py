@@ -1,0 +1,51 @@
+"""
+Tests for the Task class.
+
+IMPORTANT: Follow Test-Driven Development (TDD) principles!
+1. Write a test first
+2. Run the test (it should fail)
+3. Implement the minimal code to make it pass
+4. Commit your changes
+5. Repeat for the next feature
+
+Remember to commit after each test/implementation pair!
+"""
+
+import pytest
+from src.task import Task
+
+
+# TODO: Write your tests here
+# Required tests (minimum 4):
+# 1. Test task creation with valid data
+# 2. Test task creation with empty title raises ValueError
+# 3. Test mark_complete changes status
+# 4. Test to_dict returns correct format
+
+# Example test structure (uncomment and complete):
+# def test_create_task_with_valid_data():
+#     """Test creating a task with valid title and description."""
+#     task = Task("Write tests", "Practice TDD")
+#     assert task.title == "Write tests"
+#     assert task.description == "Practice TDD"
+#     assert task.is_complete == False
+
+
+# TODO: Add a pytest fixture for common test setup (Part 4)
+# @pytest.fixture
+# def sample_task():
+#     """Create a sample task for testing."""
+#     return Task("Test Task", "Test Description")
+
+
+# TODO: Add a parametrized test (Part 4)
+# Example:
+# @pytest.mark.parametrize("title,description", [
+#     ("Task 1", "Description 1"),
+#     ("Task 2", "Description 2"),
+# ])
+# def test_create_multiple_tasks(title, description):
+#     task = Task(title, description)
+#     assert task.title == title
+#     assert task.description == description
+
