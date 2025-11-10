@@ -32,6 +32,10 @@ def test_create_task_with_valid_data():
     assert task.description == "Practice TDD"
     assert task.is_complete == False
 
+def test_create_task_with_empty_title():
+    """Test that empty title raises ValueError."""
+    with pytest.raises(ValueError):
+        Task("", "Some description")
 
 # TODO: Add a pytest fixture for common test setup (Part 4)
 # @pytest.fixture
