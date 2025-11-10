@@ -43,6 +43,16 @@ def test_mark_complete_changes_status():
     task.mark_complete()
     assert task.is_complete == True
 
+def test_to_dict_returns_correct_format():
+    """Test that to_dict returns the correct dictionary representation."""
+    task = Task("Sample Task", "Sample Description")
+    expected_dict = {
+        "title": "Sample Task",
+        "description": "Sample Description",
+        "is_complete": False
+    }
+    assert task.to_dict() == expected_dict
+
 # TODO: Add a pytest fixture for common test setup (Part 4)
 # @pytest.fixture
 # def sample_task():
