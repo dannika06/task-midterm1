@@ -65,13 +65,13 @@ def test_mark_complete(sample_task):
     assert sample_task.is_complete == True
 
 # TODO: Add a parametrized test (Part 4)
-# Example:
-# @pytest.mark.parametrize("title,description", [
-#     ("Task 1", "Description 1"),
-#     ("Task 2", "Description 2"),
-# ])
-# def test_create_multiple_tasks(title, description):
-#     task = Task(title, description)
-#     assert task.title == title
-#     assert task.description == description
+@pytest.mark.parametrize("title,description", [
+    ("Task 1", "Description 1"),
+    ("Task 2", "Description 2"),
+])
+def test_create_multiple_tasks(title, description):
+    task = Task(title, description)
+    assert task.title == title
+    assert task.description == description
+    assert task.is_complete == False
 
