@@ -49,5 +49,9 @@ class Task:
             dict: Dictionary with 'title', 'description', and 'is_complete' keys
         """
         # TODO: Implement this method
-        pass
+        return {
+            "title": self.title,
+            "description": self.description,
+            "is_complete": self.is_complete
+        }
 
