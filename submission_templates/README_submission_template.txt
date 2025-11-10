@@ -1,7 +1,7 @@
 Instructions for generating submission files:
 
 1. repository-link.txt
-   - Copy the template and fill in your information
+   - https://github.com/dannika06/task-midterm1
 
 2. coverage-report.txt
    - Run: pytest --cov=src --cov-report=term-missing > coverage-report.txt

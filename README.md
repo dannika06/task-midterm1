@@ -45,8 +45,8 @@ task_dict = task.to_dict()
 ## What I Learned
 [1 paragraph reflecting on skills from Weeks 1-5]
 ```
-Between Weeks 1 and 5 I learned about GitHub, how to use it and why it is useful. I learned about the command line and why it can be useful and how to actually use it. This was really interesting because I have never learned about the command line before and what its purpose was. In GitHub I learned how to use it with other people and how to request pushes and merges which will be very useful in the future. I also learned 
-
+Between Weeks 1 and 5 I learned about GitHub, how to use it and why it is useful. I learned about the command line and why it can be useful and how to actually use it. This was really interesting because I have never learned about the command line before and what its purpose was. In GitHub I learned how to use it with other people and how to request pushes and merges which will be very useful in the future. I also learned how to write test functions and about TDD where you write tests firsts and then write minimal code to fix any errors. I find this to be very useful because you are able to plan out what you want your project to do and then make little changes to reach that goal. I controls how much code you actually write at once. 
+```
 ---
 
 ## Submission Instructions
