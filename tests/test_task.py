@@ -59,6 +59,10 @@ def sample_task():
     """Create a sample task for testing."""
     return Task("Test Task", "Test Description")
 
+def test_mark_complete(sample_task):
+    """Test marking a task as complete."""
+    sample_task.mark_complete()
+    assert sample_task.is_complete == True
 
 # TODO: Add a parametrized test (Part 4)
 # Example:
