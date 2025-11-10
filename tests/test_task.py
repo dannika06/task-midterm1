@@ -54,10 +54,10 @@ def test_to_dict_returns_correct_format():
     assert task.to_dict() == expected_dict
 
 # TODO: Add a pytest fixture for common test setup (Part 4)
-# @pytest.fixture
-# def sample_task():
-#     """Create a sample task for testing."""
-#     return Task("Test Task", "Test Description")
+@pytest.fixture
+def sample_task():
+    """Create a sample task for testing."""
+    return Task("Test Task", "Test Description")
 
 
 # TODO: Add a parametrized test (Part 4)
