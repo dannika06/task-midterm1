@@ -39,7 +39,7 @@ class Task:
     def mark_complete(self):
         """Mark the task as complete."""
         # TODO: Implement this method
-        pass
+        self.is_complete = True
     
     def to_dict(self):
         """
