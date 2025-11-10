@@ -37,6 +37,12 @@ def test_create_task_with_empty_title():
     with pytest.raises(ValueError):
         Task("", "Some description")
 
+def test_mark_complete_changes_status():
+    """Test that mark_complete sets is_complete to True."""
+    task = Task("Sample Task", "Sample Description")
+    task.mark_complete()
+    assert task.is_complete == True
+
 # TODO: Add a pytest fixture for common test setup (Part 4)
 # @pytest.fixture
 # def sample_task():
