@@ -30,7 +30,11 @@ class Task:
         """
         # TODO: Implement initialization
         # Remember to validate that title is not empty!
-        pass
+        if not title:
+            raise ValueError("Title cannot be empty")
+        self.title = title
+        self.description = description
+        self.is_complete = False
     
     def mark_complete(self):
         """Mark the task as complete."""
