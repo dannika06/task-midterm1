@@ -23,12 +23,14 @@ from src.task import Task
 # 4. Test to_dict returns correct format
 
 # Example test structure (uncomment and complete):
-# def test_create_task_with_valid_data():
-#     """Test creating a task with valid title and description."""
-#     task = Task("Write tests", "Practice TDD")
-#     assert task.title == "Write tests"
-#     assert task.description == "Practice TDD"
-#     assert task.is_complete == False
+def test_create_task_with_valid_data():
+    """Test creating a task with valid title and description."""
+    #Arrange
+    task = Task("Write tests", "Practice TDD")
+    #Act & Assert
+    assert task.title == "Write tests"
+    assert task.description == "Practice TDD"
+    assert task.is_complete == False
 
 
 # TODO: Add a pytest fixture for common test setup (Part 4)
